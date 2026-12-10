@@ -1,0 +1,7 @@
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\bin\Debug\CareClinicClient.exe.config
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\bin\Debug\CareClinicClient.exe
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\bin\Debug\CareClinicClient.pdb
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\obj\Debug\CareClinicClient.csproj.AssemblyReference.cache
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\obj\Debug\CareClinicClient.csproj.CoreCompileInputs.cache
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\obj\Debug\CareClinicClient.exe
+C:\Users\Rawan\Desktop\CareClinic_Full_Repo_v2\CareClinic\CareClinicClient\obj\Debug\CareClinicClient.pdb

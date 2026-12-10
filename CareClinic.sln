@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindowsFormsApp1", "WindowsFormsApp1\WindowsFormsApp1.csproj", "{22F54B3B-1E0A-4A32-88B9-257A7228FA32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CareClinicClient", "CareClinicClient\CareClinicClient.csproj", "{7D3B1C52-9E4A-4F1B-8C2D-5A6E7F801234}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{22F54B3B-1E0A-4A32-88B9-257A7228FA32}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{22F54B3B-1E0A-4A32-88B9-257A7228FA32}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{22F54B3B-1E0A-4A32-88B9-257A7228FA32}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{22F54B3B-1E0A-4A32-88B9-257A7228FA32}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D3B1C52-9E4A-4F1B-8C2D-5A6E7F801234}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D3B1C52-9E4A-4F1B-8C2D-5A6E7F801234}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D3B1C52-9E4A-4F1B-8C2D-5A6E7F801234}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D3B1C52-9E4A-4F1B-8C2D-5A6E7F801234}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
